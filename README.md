@@ -1,62 +1,38 @@
-<h1 align="center">Hi 👋, I'm Anand Kumar Yadav</h1>
-<h3 align="center">💻 Web Developer | Java & Full Stack Enthusiast | AI + IoT Learner</h3>
+# Hi there, I'm Anand Kumar Yadav! 👋
+### Full Stack Developer | AI & IoT Enthusiast | B.Tech IT '26
+
+I am a results-driven **Full Stack Developer** passionate about building scalable web applications and exploring the intersection of **Artificial Intelligence** and **Internet of Things (IoT)**. Currently pursuing my B.Tech in Information Technology from Bansal Institute of Engineering and Technology, Lucknow.
 
 ---
 
-### 🧠 About Me  
-- 🎓 B.Tech in **Information Technology** | AKTU, Lucknow (2022–2026)  
-- 🌱 Currently learning **Machine Learning** and **IoT-based Web Integration**  
-- 💡 Passionate about **Full Stack Java Development** and **AI integration**  
-- 🤝 Open to collaboration and open-source contributions  
+### 🛠️ What I'm currently working on:
+- **[QuantNest](https://quant-nest.vercel.app):** A modern Financial AI Dashboard using the **MERN Stack** and **Groq AI (Llama 3)** to provide deep financial insights and real-time data visualization.
+- Refining my skills in **Cloud-Integrated Hardware** and **RESTful API** optimization.
+
+### 💻 Technical Toolbox:
+- **Languages:** JavaScript (ES6+), Java, Python, C++, SQL.
+- **Frontend:** React.js, Vite, Tailwind CSS, Chart.js, HTML5/CSS3.
+- **Backend:** Node.js, Express.js, Java (Servlets/JDBC).
+- **Database:** MongoDB Atlas, MySQL.
+- **IoT:** NodeMCU (ESP8266), IoT Sensors, Cloud Alert Integration.
+- **Tools:** Git, GitHub, Vercel, Render, Netlify, Postman.
+
+### 📜 Certifications:
+- 🎓 **Crash Course on Python** – Google ([Verify](https://coursera.org))
+- 🌐 **Full Stack Web Development** – Digital Navik
+- ☕ **Java Web Development** – HCLTech
 
 ---
 
-### ⚙️ Tech Stack  
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JSP-007396?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Servlets-4B8BBE?style=for-the-badge&logo=java&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</p>
+### 📊 GitHub Stats:
+![Anand's GitHub stats](https://github-readme-stats.vercel.app)
+![Top Langs](https://github-readme-stats.vercel.app)
 
 ---
 
-### 💻 Featured Projects  
-- 🔹 **[Instasmart Application](https://github.com/alexalpha2027/Instasmart)** — Full stack Java-based social media web app  
-- 🔹 **[Home Automation System (IoT + Web)](https://github.com/alexalpha2027/HomeAutomation)** — Gas leakage detection & alert system using NodeMCU and sensors  
-- 🔹 **[My Resume Demo](https://github.com/alexalpha2027/myresumeDemo)** — Responsive HTML/CSS resume template  
+### 📫 Connect with me:
+- **Portfolio:** [anandyadavdev.in](https://anandyadavdev.in)
+- **LinkedIn:** [://linkedin.com](https://://linkedin.com)
+- **Email:** [anandyadav3365@gmail.com](mailto:anandyadav3365@gmail.com)
 
----
-
-### 📊 GitHub Stats  
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alexalpha2027&show_icons=true&theme=radical" alt="GitHub Stats" width="48%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alexalpha2027&theme=radical" alt="GitHub Streak" width="48%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexalpha2027&layout=compact&theme=radical" alt="Top Languages" width="48%"/>
-</p>
-
----
-
-### 🌐 Connect with Me  
-<p align="center">
-  <a href="https://linkedin.com/in/anandyadavdev" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:anandyadav3365@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/alexalpha2027" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
-
----
-⭐ *“Code with logic, build with passion.”*  
+*"I don't just write code; I build solutions that bridge the gap between hardware and intelligence."*
