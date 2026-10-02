@@ -6,6 +6,7 @@ I am a results-driven **Full Stack Developer** passionate about building scalabl
 ---
 
 ### 🛠️ What I'm currently working on:
+- **[Intermediate College Gazipur (ICG)](https://icg-website-3w6.pages.dev):** A bilingual education platform with admissions, student services, and protected staff workflows. Full-stack development with **React, Vite, Cloudflare Pages Functions, and D1 (SQLite)**. Source maintained in a private repository.
 - **[QuantNest](https://quant-nest.vercel.app):** A modern Financial AI Dashboard using the **MERN Stack** and **Groq AI (Llama 3)** to provide deep financial insights and real-time data visualization.
 - **[TaskFlow](https://github.com/anandyadavdev/TaskFlow):** A full-stack Kanban app (Flask REST API + React/Vite, SQLite/SQLAlchemy) with 22 passing tests, deployed on Render + Vercel.
 - Refining my skills in **Cloud-Integrated Hardware** and **RESTful API** optimization.
